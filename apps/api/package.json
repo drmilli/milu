@@ -4,10 +4,10 @@
   "private": true,
   "scripts": {
     "predev": "npm run -w @milu/agent-core build",
-    "dev": "tsx watch src/index.ts",
+    "dev": "node init && tsx watch src/index.ts",
     "prebuild": "npm run -w @milu/agent-core build",
-    "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && NODE_OPTIONS=--max-old-space-size=2048 tsc",
-    "start": "node dist/index.js",
+    "build": "node init && node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && NODE_OPTIONS=--max-old-space-size=2048 tsc",
+    "start": "node init && node dist/index.js",
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
     "db:push": "NODE_PATH=./node_modules drizzle-kit push:pg",

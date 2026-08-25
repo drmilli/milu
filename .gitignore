@@ -3,8 +3,7 @@ dist/
 .next/
 .turbo/
 *.tsbuildinfo
-.env
-.env.local
 .DS_Store
 coverage/
 *.log
+config.bat
